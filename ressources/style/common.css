@@ -1,0 +1,95 @@
+body {
+  background-color: #f0f0f0;
+  font-family: "Google Sans", sans-serif;
+}
+
+#phpStat {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  padding: 50px;
+  margin: 10px;
+}
+
+h2 {
+  margin: 0;
+  color: #8c8c8c;
+  font-size: 18px;
+}
+
+p {
+  font-size: 14px;
+}
+
+#graph {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 30px 0;
+}
+
+.row {
+  text-align: left;
+  width: 100px;
+  font-size: 16px;
+  height: 45px;
+  vertical-align: middle;
+}
+
+.col {
+  text-align: center;
+  font-size: 18px;
+  padding-bottom: 20px;
+}
+
+td {
+  height: 45px;
+  padding: 0;
+  position: relative;
+}
+
+td::before, td::after {
+  content: "";
+  position: absolute;
+  background-color: #e0e0e0;
+  z-index: 0;
+}
+
+td::before {
+  height: 1px;
+  width: 100%;
+  top: 50%;
+  left: 0;
+}
+
+td::after {
+  width: 1px;
+  height: 100%;
+  top: 0;
+  left: 50%;
+}
+
+.dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  opacity: 0.85;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.dot:hover::after {
+  content: attr(data-installations) " installations";
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 6px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
