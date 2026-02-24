@@ -75,21 +75,9 @@ td::after {
   left: 50%;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  opacity: 0.85;
+  opacity: 0.8;
   cursor: pointer;
   z-index: 2;
 }
 
-.dot:hover::after {
-  content: attr(data-installations) " installations";
-  position: absolute;
-  bottom: 130%;
-  left: 50%;
-  transform: translateX(-50%);
-  background: #333;
-  color: #fff;
-  padding: 6px 8px;
-  font-size: 12px;
-  border-radius: 4px;
-  white-space: nowrap;
-}
+

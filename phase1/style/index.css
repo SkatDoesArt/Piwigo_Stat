@@ -1,3 +1,16 @@
+.dot:hover::after {
+  content: attr(data-installations) " installations";
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 6px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
 .p1 {
   width: 65px;
   height: 65px;
